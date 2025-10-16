@@ -1,0 +1,20 @@
+ #bmibody {
+      animation: borderGlow 5s linear infinite;
+      border: 3px solid rgb(255, 0, 150);
+      border-radius: 20px;
+      padding: 20px;
+      transition: 0.5s;
+    }
+
+    @keyframes borderGlow {
+      0% { border-color: rgb(255, 0, 150); }
+      25% { border-color: rgb(0, 191, 255); }
+      50% { border-color: rgb(0, 255, 128); }
+      75% { border-color: rgb(255, 255, 0); }
+      100% { border-color: rgb(255, 0, 150); }
+    }
+
+    /* Smooth hover effect */
+    body:hover {
+      box-shadow: 0 0 30px rgba(0, 255, 255, 0.5);
+    }
